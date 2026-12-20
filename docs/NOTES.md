@@ -67,7 +67,7 @@ Running log of decisions and assumptions, one section per block.
   - Checked at 1280px with all 6 headless scenarios: every value matches the earlier run.
 
 ## Block 5: Deploy → https://ryan-retail-kpis.streamlit.app/
-- Deployed from `main` (GitHub `RyanS2025/analytics-assessment`) to Streamlit Community Cloud, with `dashboard.py` as the entry point. `retail.duckdb` is committed (decision 22); `data/raw/` and `data/processed/` are not in the repo.
+- Deployed from `main` (GitHub `ryanbsinha/analytics-assessment`) to Streamlit Community Cloud, with `dashboard.py` as the entry point. `retail.duckdb` is committed (decision 22); `data/raw/` and `data/processed/` are not in the repo.
 - Checked the live app at 1280px: the tiles match local (£9.74M, 39.1%, £487.85, £1,894 mean / £644 median, £164k), and the insight shows the final wording.
 - The first load after the app has been idle took about 40s (Community Cloud wakes a sleeping app). The browser console errors are platform noise (analytics and an anonymous user-details 404), not app errors.
 - Community Cloud redeploys on every push to `main`. If an SQL change is pushed without a rebuilt `retail.duckdb`, the live app goes stale, so the README's refresh steps matter.
